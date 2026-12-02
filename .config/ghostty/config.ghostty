@@ -1,7 +1,5 @@
-#theme = Gruvbox Material Dark
-
-#config-file = ./themes/Base2Tone Field Dark
-config-file = ./themes/Gruvbox Material Dark
+theme = Gruvbox Material Dark
+#theme = Base2Tone Field Dark
 
 custom-shader-animation = always
 
@@ -11,7 +9,8 @@ custom-shader = shaders/blur_crt.glsl
 custom-shader = shaders/blur_vignette.glsl
 #custom-shader = shaders/perfection.glsl
 #custom-shader = shaders/cursor_slasher.glsl
-custom-shader = shaders/smear_cursor_blocks.glsl
+#custom-shader = shaders/smear_cursor_blocks.glsl
+custom-shader = shaders/cursor_glide.glsl
 #custom-shader = shaders/in-game-crt-cursor.glsl
 #custom-shader = shaders/glitchy.glsl
 custom-shader = shaders/static.gsls
@@ -49,7 +48,7 @@ shell-integration = zsh
 shell-integration-features = no-cursor, no-sudo, no-title, no-path
 cursor-style = block
 cursor-style-blink = true
-cursor-opacity = 1
+cursor-opacity = 0
 title = " "
 background-opacity = 0.65
 # background-blur = true
